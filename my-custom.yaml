@@ -26,3 +26,4 @@ payload:
   - DOMAIN-SUFFIX,onorca.dev
   - DOMAIN-SUFFIX,tailscale.com
   - DOMAIN-SUFFIX,buddy.ai
+  - DOMAIN-SUFFIX,cobalt.tools
